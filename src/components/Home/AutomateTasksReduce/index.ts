@@ -1,0 +1,1 @@
+export { AutomateTasksReduce } from "./AutomateTasksReduce";

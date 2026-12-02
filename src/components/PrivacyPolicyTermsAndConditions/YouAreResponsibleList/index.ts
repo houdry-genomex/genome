@@ -1,0 +1,1 @@
+export { YouAreResponsibleList } from "./YouAreResponsibleList";

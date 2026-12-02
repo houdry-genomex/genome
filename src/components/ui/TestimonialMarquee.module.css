@@ -1,0 +1,158 @@
+.section {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  padding: 104px 0 112px;
+  background: #050505;
+  color: #fff;
+}
+
+.heading {
+  width: min(1200px, calc(100% - 80px));
+  margin: 0 auto 58px;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 24px;
+  color: #9b9b9b;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .14em;
+}
+
+.eyebrow::before {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #fff;
+  content: "";
+}
+
+.title {
+  max-width: 760px;
+  margin: 0;
+  font-size: clamp(42px, 6vw, 78px);
+  font-weight: 500;
+  letter-spacing: -.055em;
+  line-height: .98;
+}
+
+.description {
+  max-width: 600px;
+  margin: 28px 0 0;
+  color: #9b9b9b;
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.marqueeWindow {
+  position: relative;
+}
+
+.marqueeWindow::before,
+.marqueeWindow::after {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  bottom: 0;
+  width: min(10vw, 150px);
+  pointer-events: none;
+  content: "";
+}
+
+.marqueeWindow::before {
+  left: 0;
+  background: linear-gradient(90deg, #050505, transparent);
+}
+
+.marqueeWindow::after {
+  right: 0;
+  background: linear-gradient(270deg, #050505, transparent);
+}
+
+.row {
+  display: flex;
+  width: max-content;
+  animation: marquee 46s linear infinite;
+}
+
+.rowReverse {
+  animation-direction: reverse;
+  animation-duration: 52s;
+}
+
+.row:hover {
+  animation-play-state: paused;
+}
+
+.group {
+  display: flex;
+  gap: 18px;
+  padding: 9px;
+}
+
+.card {
+  width: 390px;
+  min-height: 210px;
+  padding: 26px;
+  border: 1px solid #242424;
+  border-radius: 16px;
+  background: #0d0d0d;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 4%);
+}
+
+.person {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.avatar {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 1px solid #303030;
+  border-radius: 50%;
+  background: #171717;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.name {
+  margin: 0 0 3px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.role {
+  margin: 0;
+  color: #777;
+  font-size: 13px;
+}
+
+.quote {
+  margin: 25px 0 0;
+  color: #c6c6c6;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+@keyframes marquee {
+  to { transform: translateX(-50%); }
+}
+
+@media (max-width: 809px) {
+  .section { padding: 78px 0 84px; }
+  .heading { width: calc(100% - 40px); margin-bottom: 42px; }
+  .description { font-size: 16px; }
+  .card { width: 310px; min-height: 220px; padding: 22px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .row { animation-play-state: paused; }
+}

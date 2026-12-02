@@ -1,0 +1,1 @@
+export { IntelligentProtection } from "./IntelligentProtection";

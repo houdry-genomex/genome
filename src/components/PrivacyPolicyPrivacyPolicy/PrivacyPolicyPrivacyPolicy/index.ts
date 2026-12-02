@@ -1,0 +1,1 @@
+export { PrivacyPolicyPrivacyPolicy } from "./PrivacyPolicyPrivacyPolicy";
