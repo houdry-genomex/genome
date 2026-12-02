@@ -11208,14 +11208,14 @@
 }
 
 .highlightedText {
-  padding: 80px 40px;
+  padding: 180px 40px 100px;
   display: flex;
   position: relative;
   width: 100%;
   height: min-content;
-  padding-top: 80px;
+  padding-top: 180px;
   padding-right: 40px;
-  padding-bottom: 80px;
+  padding-bottom: 100px;
   padding-left: 40px;
   flex-grow: 0;
   flex-shrink: 0;
@@ -11227,6 +11227,7 @@
   row-gap: 10px;
   column-gap: 10px;
   place-content: center;
+  background-color: rgb(0, 0, 0);
 }
 
 .we {
@@ -62327,8 +62328,10 @@
     transform: scale(1.19927);
   }
   .highlightedText {
-    padding: 80px 20px;
+    padding: 120px 20px 80px;
+    padding-top: 120px;
     padding-right: 20px;
+    padding-bottom: 80px;
     padding-left: 20px;
   }
   .we2 {
