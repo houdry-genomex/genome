@@ -12,12 +12,12 @@ const structuredData = [];
 export const metadata: Metadata = {
   title: "Predictive Analytics: Staying Ahead of Market Trends - My Framer Site",
   description:
-    "COSMOQ is a modern Framer template built for AI startups and enterprises. Launch fast, scale easily, and showcase your AI products, workflows, and services with clarity, style, and impact—all in one powerful, responsive design.",
+    "Genome builds software, infrastructure, and intelligent systems across AI, developer tools, scientific computing, and healthcare technology.",
   alternates: { canonical: siteUrl("/blog/predictive-analytics-staying-ahead-of-market-trends") },
   openGraph: {
     title: "Predictive Analytics: Staying Ahead of Market Trends - My Framer Site",
     description:
-      "COSMOQ is a modern Framer template built for AI startups and enterprises. Launch fast, scale easily, and showcase your AI products, workflows, and services with clarity, style, and impact—all in one powerful, responsive design.",
+      "Genome builds software, infrastructure, and intelligent systems across AI, developer tools, scientific computing, and healthcare technology.",
     url: siteUrl("/blog/predictive-analytics-staying-ahead-of-market-trends"),
     images: [
       siteAssetUrl(
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Predictive Analytics: Staying Ahead of Market Trends - My Framer Site",
     description:
-      "COSMOQ is a modern Framer template built for AI startups and enterprises. Launch fast, scale easily, and showcase your AI products, workflows, and services with clarity, style, and impact—all in one powerful, responsive design.",
+      "Genome builds software, infrastructure, and intelligent systems across AI, developer tools, scientific computing, and healthcare technology.",
     images: [
       siteAssetUrl(
         "https://framerusercontent.com/images/eoun6TSlzgiGrR2ymIUIMLB16I.png?width=1200&height=904",

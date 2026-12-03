@@ -1171,3 +1171,8 @@ body {
   font-weight: 400;
   line-height: normal;
 }
+
+/* Hide the imported template marketplace badge on every route. */
+[class*="buyNowButton"] {
+  display: none !important;
+}

@@ -603,7 +603,7 @@ export function PageSection() {
                           </span>
                           <span> </span>
                           <span className={styles.cosmoq} data-framecoded-motion={"rj3k"}>
-                            COSMOQ
+                            Genome
                           </span>
                           <span> </span>
                           <span className={styles.the} data-framecoded-motion={"rj3m"}>
@@ -926,7 +926,7 @@ export function PageSection() {
                         <nav className={styles.links6}>
                           <div className={styles.instagram}>
                             <a
-                              href={"https://www.instagram.com/jitu.ux/"}
+                              href={"https://github.com/houdry-genomex"}
                               target={"_blank"}
                               rel="noopener noreferrer"
                               className={styles.instagramLink}
@@ -939,7 +939,7 @@ export function PageSection() {
                                   className={styles.instagram3}
                                   data-framecoded-state={"h10e2obys0_0"}
                                 >
-                                  Instagram
+                                  GitHub
                                 </p>
                               </div>
                               <div
@@ -950,7 +950,7 @@ export function PageSection() {
                           </div>
                           <div className={styles.twitter}>
                             <a
-                              href={"https://x.com/jituux"}
+                              href={"https://www.houdry.live/"}
                               target={"_blank"}
                               rel="noopener noreferrer"
                               className={styles.twitterLink}
@@ -963,7 +963,7 @@ export function PageSection() {
                                   className={styles.twitter3}
                                   data-framecoded-state={"hf76bn8s0_0"}
                                 >
-                                  X/twitter
+                                  Houdry
                                 </p>
                               </div>
                               <div
@@ -974,7 +974,7 @@ export function PageSection() {
                           </div>
                           <div className={styles.linkedin}>
                             <a
-                              href={"https://www.linkedin.com/in/jitendra-raut/"}
+                              href={"/contact"}
                               target={"_blank"}
                               rel="noopener noreferrer"
                               className={styles.linkedinLink}
@@ -987,7 +987,7 @@ export function PageSection() {
                                   className={styles.linkedin3}
                                   data-framecoded-state={"h1srgf4ns0_0"}
                                 >
-                                  Linkedin
+                                  Contact
                                 </p>
                               </div>
                               <div
@@ -998,7 +998,7 @@ export function PageSection() {
                           </div>
                           <div className={styles.reddit}>
                             <a
-                              href={"https://www.reddit.com/"}
+                              href={"mailto:admin@houdry.live"}
                               target={"_blank"}
                               rel="noopener noreferrer"
                               className={styles.redditLink}
@@ -1008,7 +1008,7 @@ export function PageSection() {
                             >
                               <div className={styles.reddit2}>
                                 <p className={styles.reddit3} data-framecoded-state={"hpl3ap8s0_0"}>
-                                  Reddit
+                                  Email
                                 </p>
                               </div>
                               <div
@@ -1027,7 +1027,7 @@ export function PageSection() {
                       <div className={styles.copyright}>
                         <div className={styles.allRightsReserved}>
                           <p className={styles.allRightsReserved2}>
-                            All rights reserved for @COSMOQ
+                            All rights reserved by Genome.
                           </p>
                         </div>
                       </div>
@@ -1035,12 +1035,12 @@ export function PageSection() {
                         <div className={styles.designedByJitu}>
                           <p className={styles.designedByJitu2}>
                             <a
-                              href={"https://fremix.design/"}
+                              href={"/"}
                               target={"_blank"}
                               rel="noopener noreferrer"
                               className={styles.designedByJituLink}
                             >
-                              Designed by Jitu Raut @fremix.design
+                              Built by Genome
                             </a>
                           </p>
                         </div>

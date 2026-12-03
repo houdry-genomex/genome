@@ -7,22 +7,22 @@ import { motionDefinitions, interactionDefinitions } from "@/components/Blog/Blo
 const structuredData = [];
 
 export const metadata: Metadata = {
-  title: "COSMOQ - Automation and AI Agent Template",
+  title: "Genome — Technology for Problems That Matter",
   description:
-    "COSMOQ is a modern Framer template built for AI startups and enterprises. Launch fast, scale easily, and showcase your AI products, workflows, and services with clarity, style, and impact—all in one powerful, responsive design.",
+    "Genome builds software, infrastructure, and intelligent systems across AI, developer tools, scientific computing, and healthcare technology.",
   alternates: { canonical: siteUrl("/blog") },
   openGraph: {
-    title: "COSMOQ - Automation and AI Agent Template",
+    title: "Genome — Technology for Problems That Matter",
     description:
-      "COSMOQ is a modern Framer template built for AI startups and enterprises. Launch fast, scale easily, and showcase your AI products, workflows, and services with clarity, style, and impact—all in one powerful, responsive design.",
+      "Genome builds software, infrastructure, and intelligent systems across AI, developer tools, scientific computing, and healthcare technology.",
     url: siteUrl("/blog"),
     images: [siteAssetUrl("https://framerusercontent.com/assets/LaGEDiVbTeEg75rIXlNKdeL8x4.png")],
   },
   twitter: {
     card: "summary_large_image",
-    title: "COSMOQ - Automation and AI Agent Template",
+    title: "Genome — Technology for Problems That Matter",
     description:
-      "COSMOQ is a modern Framer template built for AI startups and enterprises. Launch fast, scale easily, and showcase your AI products, workflows, and services with clarity, style, and impact—all in one powerful, responsive design.",
+      "Genome builds software, infrastructure, and intelligent systems across AI, developer tools, scientific computing, and healthcare technology.",
     images: [siteAssetUrl("https://framerusercontent.com/assets/LaGEDiVbTeEg75rIXlNKdeL8x4.png")],
   },
 };

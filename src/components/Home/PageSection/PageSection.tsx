@@ -4598,7 +4598,7 @@ export function PageSection() {
                       </div>
                       <div className={styles.socialConnect}>
                         <div className={styles.title31}>
-                          <p className={styles.socialConnect2}>Projects</p>
+                          <p className={styles.socialConnect2}>Connect</p>
                         </div>
                         <nav className={styles.links6}>
                           <div className={styles.instagram}>
@@ -4633,30 +4633,26 @@ export function PageSection() {
                           </div>
                           <div className={styles.linkedin}>
                             <a
-                              href={"https://whif-ide.vercel.app/"}
-                              target={"_blank"}
-                              rel="noopener noreferrer"
+                              href={"/contact"}
                               className={styles.linkedinLink}
                               data-highlight={"true"}
                               tabIndex={"0"}
                             >
                               <div className={styles.linkedin2}>
-                                <p className={styles.linkedin3}>WHIF IDE</p>
+                                <p className={styles.linkedin3}>Contact</p>
                               </div>
                               <div className={styles.line45}></div>
                             </a>
                           </div>
                           <div className={styles.reddit}>
                             <a
-                              href={"https://unbuilt-xsl3.onrender.com/"}
-                              target={"_blank"}
-                              rel="noopener noreferrer"
+                              href={"mailto:admin@houdry.live"}
                               className={styles.redditLink}
                               data-highlight={"true"}
                               tabIndex={"0"}
                             >
                               <div className={styles.reddit2}>
-                                <p className={styles.reddit3}>UNBUILT</p>
+                                <p className={styles.reddit3}>Email</p>
                               </div>
                               <div className={styles.line46}></div>
                             </a>
@@ -4671,7 +4667,7 @@ export function PageSection() {
                       <div className={styles.copyright}>
                         <div className={styles.allRightsReserved}>
                           <p className={styles.allRightsReserved2}>
-                            © 2026 Genome. All rights reserved.
+                            All rights reserved by Genome.
                           </p>
                         </div>
                       </div>
@@ -4679,12 +4675,12 @@ export function PageSection() {
                         <div className={styles.designedByJitu}>
                           <p className={styles.designedByJitu2}>
                             <a
-                              href={"https://fremix.design/"}
+                              href={"/"}
                               target={"_blank"}
                               rel="noopener noreferrer"
                               className={styles.designedByJituLink}
                             >
-                              Designed by Jitu Raut @fremix.design
+                              Built by Genome
                             </a>
                           </p>
                         </div>

@@ -497,7 +497,7 @@ export function PageSection() {
                     </div>
                     <div className={styles.subtext2}>
                       <p className={styles.getPersonalizedGuidance}>
-                        Get personalized guidance and see how Cosmoq AI Agents can transform your
+                        Get personalized guidance and see how Genome AI Agents can transform your
                         enterprise workflows. Our experts will help you explore solutions
                       </p>
                     </div>
@@ -505,7 +505,7 @@ export function PageSection() {
                   <div className={styles.getHelp}>
                     <div className={styles.getHelp2}>
                       <a
-                        href={"mailto:support@cosmoq.com"}
+                        href={"mailto:admin@houdry.live"}
                         className={styles.primary2}
                         data-highlight={"true"}
                         tabIndex={"0"}
@@ -572,7 +572,7 @@ export function PageSection() {
                         </div>
                         <div className={styles.writeToUs}>
                           <a
-                            href={"mailto:support@cosmoq.com"}
+                            href={"mailto:admin@houdry.live"}
                             className={styles.primary3}
                             data-highlight={"true"}
                             tabIndex={"0"}
@@ -639,7 +639,7 @@ export function PageSection() {
                         </div>
                         <div className={styles.letsConnect}>
                           <a
-                            href={"mailto:support@cosmoq.com"}
+                            href={"mailto:admin@houdry.live"}
                             className={styles.primary4}
                             data-highlight={"true"}
                             tabIndex={"0"}
@@ -810,12 +810,12 @@ export function PageSection() {
                           <div className={styles.supportCosmoqCom2}>
                             <p className={styles.supportCosmoqCom3}>
                               <a
-                                href={"mailto:support@cosmoq.com"}
+                                href={"mailto:admin@houdry.live"}
                                 target={"_blank"}
                                 rel="noopener noreferrer"
                                 className={styles.supportCosmoqComLink}
                               >
-                                support@cosmoq.com
+                                admin@houdry.live
                               </a>
                             </p>
                           </div>
@@ -1444,7 +1444,7 @@ export function PageSection() {
                                   className={styles.koreAiKoreaLtd}
                                   data-framecoded-state={"t2s1947"}
                                 >
-                                  <h4 className={styles.h46}>Cosmoq ME</h4>
+                                  <h4 className={styles.h46}>Genome ME</h4>
                                 </div>
                                 <div
                                   className={styles.expandingOurReach}
@@ -1603,7 +1603,7 @@ export function PageSection() {
                           <div className={styles.cosmoqAmericas2}>
                             <div className={styles.cosmoqAmericas3}>
                               <div className={styles.koreAiKoreaLtd2}>
-                                <h4 className={styles.h462}>Cosmoq Americas</h4>
+                                <h4 className={styles.h462}>Genome Americas</h4>
                               </div>
                               <div className={styles.northAmericanHeadquarters}>
                                 <figure className={styles.figure10}>
@@ -1706,7 +1706,7 @@ export function PageSection() {
                 <div className={styles.title9}>
                   <div className={styles.curiousAboutCosmoq2}>
                     <div className={styles.alphaRangeTechnology2}>
-                      <h2 className={styles.h23}>Curious About Cosmoq?</h2>
+                      <h2 className={styles.h23}>Curious About Genome?</h2>
                     </div>
                   </div>
                   <div className={styles.subtext7}>
@@ -1742,7 +1742,7 @@ export function PageSection() {
                             data-framecoded-state={"t5s4223"}
                           >
                             <div className={styles.whatIndustriesDoesVerticaStudioWorkWith}>
-                              <p className={styles.whatIsCOSMOQ2}>What is COSMOQ?</p>
+                              <p className={styles.whatIsCOSMOQ2}>What is Genome?</p>
                             </div>
                             <div className={styles.icon11} data-framecoded-state={"t5s4226"}>
                               <div className={styles.plus} aria-hidden={"true"}>
@@ -1829,7 +1829,7 @@ export function PageSection() {
                           >
                             <div className={styles.whatIndustriesDoesVerticaStudioWorkWith3}>
                               <p className={styles.canCOSMOQIntegrate2}>
-                                Can COSMOQ integrate with our existing systems?
+                                Can Genome integrate with our existing systems?
                               </p>
                             </div>
                             <div className={styles.icon15} data-framecoded-state={"t7s5702"}>
@@ -1873,7 +1873,7 @@ export function PageSection() {
                           >
                             <div className={styles.whatIndustriesDoesVerticaStudioWorkWith4}>
                               <p className={styles.isCOSMOQSecure2}>
-                                Is COSMOQ secure for enterprise use?
+                                Is Genome secure for enterprise use?
                               </p>
                             </div>
                             <div className={styles.icon17} data-framecoded-state={"t8s6434"}>
@@ -1923,7 +1923,7 @@ export function PageSection() {
                           >
                             <div className={styles.whatIndustriesDoesVerticaStudioWorkWith5}>
                               <p className={styles.howQuicklyCan2}>
-                                How quickly can COSMOQ be implemented?
+                                How quickly can Genome be implemented?
                               </p>
                             </div>
                             <div className={styles.icon19} data-framecoded-state={"t9s7165"}>
@@ -2011,7 +2011,7 @@ export function PageSection() {
                           >
                             <div className={styles.whatIndustriesDoesVerticaStudioWorkWith7}>
                               <p className={styles.howDoesCOSMOQ2}>
-                                How does COSMOQ improve customer service?
+                                How does Genome improve customer service?
                               </p>
                             </div>
                             <div className={styles.icon23} data-framecoded-state={"t11s8605"}>
@@ -2055,7 +2055,7 @@ export function PageSection() {
                           >
                             <div className={styles.whatIndustriesDoesVerticaStudioWorkWith8}>
                               <p className={styles.isCOSMOQScalable2}>
-                                Is COSMOQ scalable for global operations?
+                                Is Genome scalable for global operations?
                               </p>
                             </div>
                             <div className={styles.icon25} data-framecoded-state={"t12s9319"}>
@@ -2103,7 +2103,7 @@ export function PageSection() {
                           </span>
                           <span> </span>
                           <span className={styles.cosmoq} data-framecoded-motion={"rawb"}>
-                            COSMOQ
+                            Genome
                           </span>
                           <span> </span>
                           <span className={styles.the} data-framecoded-motion={"rawd"}>
@@ -2387,7 +2387,7 @@ export function PageSection() {
                         <nav className={styles.links6}>
                           <div className={styles.instagram}>
                             <a
-                              href={"https://www.instagram.com/jitu.ux/"}
+                              href={"https://github.com/houdry-genomex"}
                               target={"_blank"}
                               rel="noopener noreferrer"
                               className={styles.instagramLink}
@@ -2395,14 +2395,14 @@ export function PageSection() {
                               tabIndex={"0"}
                             >
                               <div className={styles.instagram2}>
-                                <p className={styles.instagram3}>Instagram</p>
+                                <p className={styles.instagram3}>GitHub</p>
                               </div>
                               <div className={styles.line23}></div>
                             </a>
                           </div>
                           <div className={styles.twitter}>
                             <a
-                              href={"https://x.com/jituux"}
+                              href={"https://www.houdry.live/"}
                               target={"_blank"}
                               rel="noopener noreferrer"
                               className={styles.twitterLink}
@@ -2410,14 +2410,14 @@ export function PageSection() {
                               tabIndex={"0"}
                             >
                               <div className={styles.twitter2}>
-                                <p className={styles.twitter3}>X/twitter</p>
+                                <p className={styles.twitter3}>Houdry</p>
                               </div>
                               <div className={styles.line24}></div>
                             </a>
                           </div>
                           <div className={styles.linkedin}>
                             <a
-                              href={"https://www.linkedin.com/in/jitendra-raut/"}
+                              href={"/contact"}
                               target={"_blank"}
                               rel="noopener noreferrer"
                               className={styles.linkedinLink}
@@ -2425,14 +2425,14 @@ export function PageSection() {
                               tabIndex={"0"}
                             >
                               <div className={styles.linkedin2}>
-                                <p className={styles.linkedin3}>Linkedin</p>
+                                <p className={styles.linkedin3}>Contact</p>
                               </div>
                               <div className={styles.line25}></div>
                             </a>
                           </div>
                           <div className={styles.reddit}>
                             <a
-                              href={"https://www.reddit.com/"}
+                              href={"mailto:admin@houdry.live"}
                               target={"_blank"}
                               rel="noopener noreferrer"
                               className={styles.redditLink}
@@ -2440,7 +2440,7 @@ export function PageSection() {
                               tabIndex={"0"}
                             >
                               <div className={styles.reddit2}>
-                                <p className={styles.reddit3}>Reddit</p>
+                                <p className={styles.reddit3}>Email</p>
                               </div>
                               <div className={styles.line26}></div>
                             </a>
@@ -2455,7 +2455,7 @@ export function PageSection() {
                       <div className={styles.copyright}>
                         <div className={styles.allRightsReserved}>
                           <p className={styles.allRightsReserved2}>
-                            All rights reserved for @COSMOQ
+                            All rights reserved by Genome.
                           </p>
                         </div>
                       </div>
@@ -2463,12 +2463,12 @@ export function PageSection() {
                         <div className={styles.designedByJitu}>
                           <p className={styles.designedByJitu2}>
                             <a
-                              href={"https://fremix.design/"}
+                              href={"/"}
                               target={"_blank"}
                               rel="noopener noreferrer"
                               className={styles.designedByJituLink}
                             >
-                              Designed by Jitu Raut @fremix.design
+                              Built by Genome
                             </a>
                           </p>
                         </div>

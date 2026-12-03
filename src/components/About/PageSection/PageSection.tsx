@@ -509,7 +509,7 @@ export function PageSection() {
                         <span className={styles.at4}>At</span>
                         <span className={styles.cosmoqWeBuild} data-framecoded-state={"t0s173"}>
                           {" "}
-                          Cosmoq, we build intelligent AI Agents that{" "}
+                          Genome, we build intelligent AI Agents that{" "}
                         </span>
                         <span
                           className={styles.empowerBusinessesTo}
@@ -798,7 +798,7 @@ export function PageSection() {
                     </div>
                     <div className={styles.para}>
                       <p className={styles.whenWeStarted}>
-                        "When we started Cosmoq, our goal was simple to create AI Agents that truly
+                        "When we started Genome, our goal was simple to create AI Agents that truly
                         empower businesses. Every innovation, every solution we build is designed to
                         make enterprises smarter, faster, and more effective. Our mission is not
                         just to automate, but to redefine how work, service, and processes are done
@@ -889,7 +889,7 @@ export function PageSection() {
                 <div className={styles.title4}>
                   <div className={styles.meetTheCosmoq2}>
                     <div className={styles.alphaRangeTechnology2}>
-                      <h2 className={styles.h23}>Meet the Cosmoq Minds</h2>
+                      <h2 className={styles.h23}>Meet the Genome Minds</h2>
                     </div>
                   </div>
                   <div className={styles.subtext3}>
@@ -1191,7 +1191,7 @@ export function PageSection() {
                     <div className={styles.alphaRangeTechnology4}>
                       <p className={styles.bePartOf2}>
                         Be a part of a company that is reimagining the future of business, building
-                        AI Agents that are effective and impactful for large enterprises. At Cosmoq,
+                        AI Agents that are effective and impactful for large enterprises. At Genome,
                         you’ll collaborate with some of the brightest minds in AI, driving
                         innovation at scale.
                       </p>
@@ -1329,7 +1329,7 @@ export function PageSection() {
                           </span>
                           <span> </span>
                           <span className={styles.cosmoq} data-framecoded-motion={"r75n"}>
-                            COSMOQ
+                            Genome
                           </span>
                           <span> </span>
                           <span className={styles.the} data-framecoded-motion={"r75p"}>
@@ -1691,7 +1691,7 @@ export function PageSection() {
                         <nav className={styles.links6}>
                           <div className={styles.instagram}>
                             <a
-                              href={"https://www.instagram.com/jitu.ux/"}
+                              href={"https://github.com/houdry-genomex"}
                               target={"_blank"}
                               rel="noopener noreferrer"
                               className={styles.instagramLink}
@@ -1704,7 +1704,7 @@ export function PageSection() {
                                   className={styles.instagram3}
                                   data-framecoded-state={"h10e2obys0_0"}
                                 >
-                                  Instagram
+                                  GitHub
                                 </p>
                               </div>
                               <div
@@ -1715,7 +1715,7 @@ export function PageSection() {
                           </div>
                           <div className={styles.twitter}>
                             <a
-                              href={"https://x.com/jituux"}
+                              href={"https://www.houdry.live/"}
                               target={"_blank"}
                               rel="noopener noreferrer"
                               className={styles.twitterLink}
@@ -1728,7 +1728,7 @@ export function PageSection() {
                                   className={styles.twitter3}
                                   data-framecoded-state={"hf76bn8s0_0"}
                                 >
-                                  X/twitter
+                                  Houdry
                                 </p>
                               </div>
                               <div
@@ -1739,7 +1739,7 @@ export function PageSection() {
                           </div>
                           <div className={styles.linkedin}>
                             <a
-                              href={"https://www.linkedin.com/in/jitendra-raut/"}
+                              href={"/contact"}
                               target={"_blank"}
                               rel="noopener noreferrer"
                               className={styles.linkedinLink}
@@ -1752,7 +1752,7 @@ export function PageSection() {
                                   className={styles.linkedin3}
                                   data-framecoded-state={"h1srgf4ns0_0"}
                                 >
-                                  Linkedin
+                                  Contact
                                 </p>
                               </div>
                               <div
@@ -1763,7 +1763,7 @@ export function PageSection() {
                           </div>
                           <div className={styles.reddit}>
                             <a
-                              href={"https://www.reddit.com/"}
+                              href={"mailto:admin@houdry.live"}
                               target={"_blank"}
                               rel="noopener noreferrer"
                               className={styles.redditLink}
@@ -1773,7 +1773,7 @@ export function PageSection() {
                             >
                               <div className={styles.reddit2}>
                                 <p className={styles.reddit3} data-framecoded-state={"hpl3ap8s0_0"}>
-                                  Reddit
+                                  Email
                                 </p>
                               </div>
                               <div
@@ -1792,7 +1792,7 @@ export function PageSection() {
                       <div className={styles.copyright}>
                         <div className={styles.allRightsReserved}>
                           <p className={styles.allRightsReserved2}>
-                            All rights reserved for @COSMOQ
+                            All rights reserved by Genome.
                           </p>
                         </div>
                       </div>
@@ -1800,12 +1800,12 @@ export function PageSection() {
                         <div className={styles.designedByJitu}>
                           <p className={styles.designedByJitu2}>
                             <a
-                              href={"https://fremix.design/"}
+                              href={"/"}
                               target={"_blank"}
                               rel="noopener noreferrer"
                               className={styles.designedByJituLink}
                             >
-                              Designed by Jitu Raut @fremix.design
+                              Built by Genome
                             </a>
                           </p>
                         </div>

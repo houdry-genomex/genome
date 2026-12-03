@@ -12,14 +12,14 @@ const structuredData = [];
 export const metadata: Metadata = {
   title: "Real-Time Data Tracking: Driving Immediate Business Impact - My Framer Site",
   description:
-    "COSMOQ is a modern Framer template built for AI startups and enterprises. Launch fast, scale easily, and showcase your AI products, workflows, and services with clarity, style, and impact—all in one powerful, responsive design.",
+    "Genome builds software, infrastructure, and intelligent systems across AI, developer tools, scientific computing, and healthcare technology.",
   alternates: {
     canonical: siteUrl("/blog/real-time-data-tracking-driving-immediate-business-impact"),
   },
   openGraph: {
     title: "Real-Time Data Tracking: Driving Immediate Business Impact - My Framer Site",
     description:
-      "COSMOQ is a modern Framer template built for AI startups and enterprises. Launch fast, scale easily, and showcase your AI products, workflows, and services with clarity, style, and impact—all in one powerful, responsive design.",
+      "Genome builds software, infrastructure, and intelligent systems across AI, developer tools, scientific computing, and healthcare technology.",
     url: siteUrl("/blog/real-time-data-tracking-driving-immediate-business-impact"),
     images: [
       siteAssetUrl(
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Real-Time Data Tracking: Driving Immediate Business Impact - My Framer Site",
     description:
-      "COSMOQ is a modern Framer template built for AI startups and enterprises. Launch fast, scale easily, and showcase your AI products, workflows, and services with clarity, style, and impact—all in one powerful, responsive design.",
+      "Genome builds software, infrastructure, and intelligent systems across AI, developer tools, scientific computing, and healthcare technology.",
     images: [
       siteAssetUrl(
         "https://framerusercontent.com/images/8zl7vpvsE1HJX4aUQrkqc4Uong.png?width=1200&height=552",
